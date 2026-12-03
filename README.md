@@ -1,4 +1,18 @@
-# Marketing Performance Dashboard | Power BI
+# Marketing Performance Dashboard
+
+A Power BI report that connects marketing spend with sales outcomes so teams can compare campaigns, products, and customer performance.
+
+## At a glance
+
+[![Preview: Marketing Performance Dashboard](image/page_overview.png)](image/page_overview.png)
+
+Open the overview or jump to [Campaigns](image/page_campaign.png), [Products](image/page_product.png), [Customers](image/page_customer.png), and [Insights](image/page_insight.png).
+
+## Get started
+
+Open [Dashboard.pbix](Dashboard.pbix) in Power BI Desktop. The project includes the [Excel input workbook](Dataset.xlsx).
+
+---
 
 ![Cover](image/cover.png)
 
